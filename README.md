@@ -18,6 +18,21 @@ What is on the card:
 
 Release page: [v1.0](https://github.com/whochoostudio/whochoo-free-tools/releases/tag/v1.0)
 
+## Free download · 35mm LUT Sample (lut-sample-v1.0)
+
+**Warm 35mm Gold `.cube` + 1-page sample card PDF · no email**
+
+### ⬇ [Download `35mm-lut-sample-warm-gold.cube`](https://github.com/whochoostudio/whochoo-free-tools/releases/download/lut-sample-v1.0/35mm-lut-sample-warm-gold.cube)
+### ⬇ [Download `35mm-lut-sample-card.pdf`](https://github.com/whochoostudio/whochoo-free-tools/releases/download/lut-sample-v1.0/35mm-lut-sample-card.pdf)
+
+- `.cube` 3D LUT size 33 · made for normal (non-log) footage · intensity 60–80%
+- The **BEFORE → AFTER slider recipe** from our Short (exposure · contrast · temperature · saturation → LUT → grain)
+- Install steps for CapCut (desktop) · Premiere Pro · DaVinci Resolve
+
+Release page: [lut-sample-v1.0](https://github.com/whochoostudio/whochoo-free-tools/releases/tag/lut-sample-v1.0)
+
+**Full pack ($9): 3 LUTs + 2 grain overlays → [35mm LUT & Grain Pack Vol. 1](https://csywanderer.gumroad.com/l/35mm-film-lut-pack-vol1?utm_source=github&utm_medium=readme&utm_campaign=lut_sample_1223)**
+
 ## Full kit & Lite (Gumroad)
 
 | Product | Price | What's inside | Link |
